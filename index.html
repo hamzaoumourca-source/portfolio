@@ -1,504 +1,435 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Primary SEO -->
-    <title>Hamza Oumour | Embedded Systems, IoT & Software Developer</title>
+    <title>Hamza Oumour | Embedded Systems, Arduino & IoT Developer</title>
 
-    <meta name="description" content="Official portfolio of Hamza Oumour, also known as Oumour Hamza, a self-taught developer and maker based in Morocco. Specializing in embedded systems, Arduino, ESP32, IoT, automation, MQL5, software development and hardware prototyping. Creator of M-DuinoCore.">
-
+    <meta name="description" content="Portfolio of Hamza Oumour, a self-taught developer specializing in Arduino, ESP32, embedded systems, electronics, IoT, and software prototyping.">
     <meta name="author" content="Hamza Oumour">
-
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="googlebot" content="index, follow">
-
     <meta name="theme-color" content="#ffffff">
 
-    <!-- Canonical -->
     <link rel="canonical" href="https://hamzaoumourca-source.github.io/portfolio/">
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Hamza Oumour | Embedded Systems & Software Developer">
-    <meta property="og:description" content="Official portfolio of Hamza Oumour (Oumour Hamza), developer, maker and creator of M-DuinoCore.">
+    <meta property="og:title" content="Hamza Oumour | Developer Portfolio">
+    <meta property="og:description" content="Embedded systems, Arduino, ESP32, IoT and electronics projects by Hamza Oumour.">
     <meta property="og:url" content="https://hamzaoumourca-source.github.io/portfolio/">
     <meta property="og:site_name" content="Hamza Oumour Portfolio">
-
     <meta property="profile:first_name" content="Hamza">
     <meta property="profile:last_name" content="Oumour">
 
-    <!-- Twitter / X -->
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Hamza Oumour | Developer & Maker">
-    <meta name="twitter:description" content="Embedded Systems, IoT, Arduino, ESP32, Automation and Software Development.">
+    <meta name="twitter:title" content="Hamza Oumour | Developer Portfolio">
+    <meta name="twitter:description" content="Arduino, ESP32, embedded systems, electronics and IoT development.">
 
-    <!-- Favicon -->
-    <link rel="icon" href="favicon.ico">
-
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
-
-    <!-- Structured Data: Website, Profile and Person -->
-
+    <!-- Structured Data -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@graph": [
-
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://hamzaoumourca-source.github.io/portfolio/#website",
+          "url": "https://hamzaoumourca-source.github.io/portfolio/",
+          "name": "Hamza Oumour Portfolio",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://hamzaoumourca-source.github.io/portfolio/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://hamzaoumourca-source.github.io/portfolio/#webpage",
+          "url": "https://hamzaoumourca-source.github.io/portfolio/",
+          "name": "Hamza Oumour - Developer Portfolio",
+          "isPartOf": {
+            "@id": "https://hamzaoumourca-source.github.io/portfolio/#website"
+          },
+          "mainEntity": {
+            "@id": "https://hamzaoumourca-source.github.io/portfolio/#person"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://hamzaoumourca-source.github.io/portfolio/#person",
+          "name": "Hamza Oumour",
+          "alternateName": "Oumour Hamza",
+          "url": "https://hamzaoumourca-source.github.io/portfolio/",
+          "description": "Self-taught developer and electronics enthusiast specializing in Arduino, ESP32, embedded systems, IoT, electronics prototyping and software development.",
+          "sameAs": [
+            "https://github.com/hamzaoumourca-source",
+            "https://www.linkedin.com/in/hamza-oumour-511b16173",
+            "https://www.fiverr.com/hamuzao/prototype-your-arduino-bluetooth-project"
+          ],
+          "knowsAbout": [
+            "Arduino",
+            "ESP32",
+            "Embedded Systems",
+            "Internet of Things",
+            "Electronics",
+            "Microcontrollers",
+            "C++",
+            "C#",
+            "MQL5",
+            "Unity",
+            "3D Printing",
+            "Blender",
+            "ZBrush",
+            "Bluetooth Low Energy",
+            "IoT Prototyping"
+          ],
+          "subjectOf": [
             {
-                "@type": "WebSite",
-                "@id": "https://hamzaoumourca-source.github.io/portfolio/#website",
-                "url": "https://hamzaoumourca-source.github.io/portfolio/",
-                "name": "Hamza Oumour",
-                "alternateName": [
-                    "Oumour Hamza",
-                    "Hamza Oumour Portfolio"
-                ],
-                "inLanguage": "en"
-            },
-
-            {
-                "@type": "ProfilePage",
-                "@id": "https://hamzaoumourca-source.github.io/portfolio/#profile",
-                "url": "https://hamzaoumourca-source.github.io/portfolio/",
-                "name": "Hamza Oumour - Official Portfolio",
-                "isPartOf": {
-                    "@id": "https://hamzaoumourca-source.github.io/portfolio/#website"
-                },
-                "mainEntity": {
-                    "@id": "https://hamzaoumourca-source.github.io/portfolio/#person"
-                },
-                "inLanguage": "en"
-            },
-
-            {
-                "@type": "Person",
-                "@id": "https://hamzaoumourca-source.github.io/portfolio/#person",
-
-                "name": "Hamza Oumour",
-
-                "alternateName": [
-                    "Oumour Hamza"
-                ],
-
-                "url": "https://hamzaoumourca-source.github.io/portfolio/",
-
-                "description": "Hamza Oumour is a self-taught embedded systems and software developer, maker and hardware prototyper based in Morocco. His work includes Arduino, ESP32, IoT, automation, MQL5, Unity, Blender and software development. He created M-DuinoCore and contributed as an Arduino programmer to the Tremor Watch project.",
-
-                "jobTitle": [
-                    "Embedded Systems Developer",
-                    "Software Developer",
-                    "Hardware Prototyping Specialist",
-                    "Maker"
-                ],
-
-                "nationality": {
-                    "@type": "Country",
-                    "name": "Morocco"
-                },
-
-                "knowsAbout": [
-                    "Embedded Systems",
-                    "Arduino",
-                    "ESP32",
-                    "Internet of Things",
-                    "IoT",
-                    "Microcontrollers",
-                    "AVR",
-                    "C++",
-                    "Software Development",
-                    "Hardware Prototyping",
-                    "Automation",
-                    "MQL5",
-                    "Algorithmic Trading",
-                    "MetaTrader 5",
-                    "Unity",
-                    "Blender",
-                    "3D Printing"
-                ],
-
-                "sameAs": [
-                    "https://github.com/hamzaoumourca-source",
-                    "https://www.linkedin.com/in/hamza-oumour-511b16173",
-                    "https://www.fiverr.com/hamuzao/prototype-your-arduino-bluetooth-project"
-                    "https://www.indiegogo.com/en/projects/hamzaoumour/m-duinocore-it-s-more-than-an-arduino-in-a-chip"
-                ],
-
-                "mainEntityOfPage": {
-                    "@id": "https://hamzaoumourca-source.github.io/portfolio/#profile"
-                }
+              "@id": "https://hamzaoumourca-source.github.io/portfolio/#m-duinocore"
             }
-        ]
+          ]
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://hamzaoumourca-source.github.io/portfolio/#m-duinocore",
+          "name": "M-DuinoCore",
+          "description": "An electronics and microcontroller project presented on Indiegogo.",
+          "url": "https://www.indiegogo.com/en/projects/hamzaoumour/m-duinocore-it-s-more-than-an-arduino-in-a-chip",
+          "creator": {
+            "@id": "https://hamzaoumourca-source.github.io/portfolio/#person"
+          }
+        }
+      ]
     }
     </script>
 
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            color: #222;
+            background: #fff;
+        }
+
+        a {
+            color: #1769aa;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            padding: 70px 20px;
+            text-align: center;
+            background: #f4f6f8;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        nav {
+            padding: 15px;
+            text-align: center;
+            background: #222;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 12px;
+            font-size: 0.95rem;
+        }
+
+        main {
+            max-width: 950px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        section h2 {
+            font-size: 1.7rem;
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #eee;
+        }
+
+        article {
+            margin-bottom: 25px;
+        }
+
+        article h3 {
+            margin-bottom: 8px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 7px;
+        }
+
+        .project {
+            padding: 20px;
+            margin-bottom: 20px;
+            background: #f7f8fa;
+            border-radius: 8px;
+        }
+
+        .project h3 {
+            margin-bottom: 10px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills span {
+            padding: 7px 13px;
+            background: #edf1f5;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            background: #222;
+            color: #fff;
+        }
+
+        footer a {
+            color: #9dcaff;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Header -->
-
     <header>
-
-        <a href="/portfolio/" class="logo">
-            Hamza Oumour
-        </a>
-
-        <nav class="navigation" aria-label="Main navigation">
-
-            <a href="#services">Experiences</a>
-
-            <a href="#projects">Projects</a>
-
-            <a href="#contact">Contact</a>
-
-        </nav>
-
+        <h1>Hamza Oumour</h1>
+        <p>
+            Self-Taught Developer | Embedded Systems | Arduino | ESP32 | IoT
+        </p>
     </header>
 
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
     <main>
 
-        <!-- Main Profile -->
+        <section id="about">
+            <h2>About Me</h2>
 
-        <section class="main" id="about">
+            <p>
+                I am a self-taught developer and electronics enthusiast
+                interested in embedded systems, microcontrollers,
+                electronics, and software development.
+            </p>
 
-            <div>
+            <p>
+                My work focuses on building prototypes and practical
+                solutions using Arduino, ESP32, Bluetooth Low Energy,
+                and IoT technologies.
+            </p>
 
-                <h1>
-                    Hello, my name is<br>
-                    <span id="main-name">Hamza Oumour</span>
-                </h1>
+            <p>
+                I also explore software development, algorithmic trading
+                systems, 3D design, and digital fabrication.
+            </p>
+        </section>
 
-                <h2 id="main-description">
-                    Embedded Systems & Software Developer
-                </h2>
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <div class="skills">
+                <span>Arduino</span>
+                <span>ESP32</span>
+                <span>AVR</span>
+                <span>C / C++</span>
+                <span>C#</span>
+                <span>MQL5</span>
+                <span>Embedded Systems</span>
+                <span>IoT</span>
+                <span>Bluetooth LE</span>
+                <span>Electronics Prototyping</span>
+                <span>Unity</span>
+                <span>Blender</span>
+                <span>ZBrush</span>
+                <span>3D Printing</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article class="project">
+                <h3>M-DuinoCore</h3>
 
                 <p>
-
-                    I'm Hamza Oumour, also known as Oumour Hamza,
-                    a self-taught developer and maker based in Morocco.
-
-                    I'm interested in embedded systems, IoT,
-                    hardware prototyping, automation,
-                    algorithmic trading and software development.
-
-                    Previously, I worked as an Embedded Systems
-                    Freelancer on Fiverr, contributing to MVP
-                    prototypes for international clients.
-
-                    I also participated as the Arduino Programmer
-                    in the Tremor Watch project and created
-                    M-DuinoCore, a custom AVR-based microcontroller
-                    platform launched on Indiegogo.
-
+                    An electronics and microcontroller project developed
+                    around the Arduino ecosystem and presented through
+                    an Indiegogo campaign.
                 </p>
-
-                <a href="#projects" class="main-btn">
-                    View my Projects
-                </a>
-
-                <div class="social-icons">
-
-                    <a href="https://www.fiverr.com/hamuzao/prototype-your-arduino-bluetooth-project"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Hamza Oumour on Fiverr">
-
-                        <i class="fa-solid fa-eye-slash"></i>
-
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/hamza-oumour-511b16173"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Hamza Oumour on LinkedIn">
-
-                        <i class="fa-brands fa-linkedin"></i>
-
-                    </a>
-
-                    <a href="https://github.com/hamzaoumourca-source"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Hamza Oumour on GitHub">
-
-                        <i class="fa-brands fa-github"></i>
-
-                    </a>
-
-                    <a href="mailto:hamza.oumour.ca@gmail.com"
-                       aria-label="Email Hamza Oumour">
-
-                        <i class="fa-solid fa-envelope"></i>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Experiences -->
-
-        <section class="cards" id="services">
-
-            <h2 class="title">Experiences</h2>
-
-            <div class="content">
-
-                <article class="card">
-
-                    <div class="icon">
-                        <i class="fa-brands fa-unity"></i>
-                    </div>
-
-                    <div class="info">
-
-                        <h3>Game Development</h3>
-
-                        <p>
-                            Connecting Unity engine into the real world.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <article class="card">
-
-                    <div class="icon">
-                        <i class="fa-solid fa-microchip"></i>
-                    </div>
-
-                    <div class="info">
-
-                        <h3>Embedded Systems & IoT</h3>
-
-                        <p>
-                            Turning ideas into MVPs with Arduino,
-                            ESP32 and custom hardware.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <article class="card">
-
-                    <div class="icon">
-                        <i class="fa-solid fa-hand-holding-dollar"></i>
-                    </div>
-
-                    <div class="info">
-
-                        <h3>MQL5 Expert Advisors</h3>
-
-                        <p>
-                            Developing algorithmic trading solutions
-                            and MetaTrader 5 automation.
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Projects -->
-
-        <section class="projects" id="projects">
-
-            <h2 class="title">Projects</h2>
-
-            <div class="projects-content">
-
-                <div class="project-optional">
-
-                    <h2 id="featured-projects">
-                        Featured Projects
-                    </h2>
-
-                </div>
-
-                <article class="project-card">
-
-                    <div class="project-image">
-
-                        <a href="https://www.indiegogo.com/en/projects/hamzaoumour/m-duinocore-it-s-more-than-an-arduino-in-a-chip#/"
-                           class="project-a"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            <img
-                                src="images/m-duinocore-it-s-more-than-an-arduino-in-a-chip_Logo_ma.png"
-                                alt="M-DuinoCore custom AVR microcontroller platform created by Hamza Oumour"
-                                class="border"
-                                loading="lazy">
-
-                        </a>
-
-                    </div>
-
-
-                    <div class="project-info">
-
-                        <a href="https://www.indiegogo.com/en/projects/hamzaoumour/m-duinocore-it-s-more-than-an-arduino-in-a-chip#/"
-                           class="project-a"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            <h3>M-DuinoCore</h3>
-
-                        </a>
-
-                        <p>
-
-                            M-DuinoCore is a custom AVR-based
-                            microcontroller platform created by
-                            Hamza Oumour to go beyond the standard
-                            Arduino experience.
-
-                            Designed for embedded development,
-                            IoT prototyping and rapid MVP creation,
-                            the project was showcased through
-                            an Indiegogo crowdfunding campaign.
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-
-            <div class="projects-content">
-
-                <div class="project-optional"></div>
-
-                <article class="project-card">
-
-                    <div class="project-image">
-
-                        <a href="https://www.pmu.edu.sa/attachments/academics/pdf/udp/coe/dept/me/fall2019_2020/designing_tremor_watch_report.pdf"
-                           class="project-a"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            <img
-                                src="images/animation.gif"
-                                alt="Tremor Watch wearable embedded systems project"
-                                class="border"
-                                loading="lazy">
-
-                        </a>
-
-                    </div>
-
-
-                    <div class="project-info">
-
-                        <a href="https://www.pmu.edu.sa/attachments/academics/pdf/udp/coe/dept/me/fall2019_2020/designing_tremor_watch_report.pdf"
-                           class="project-a"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            <h3>Tremor Watch</h3>
-
-                        </a>
-
-                        <p>
-
-                            Tremor Watch is a wearable embedded system
-                            designed to analyze hand tremors and provide
-                            real-time haptic feedback.
-
-                            As the project's Arduino Programmer,
-                            Hamza Oumour contributed to firmware
-                            development and hardware integration
-                            for the prototype.
-
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Contact -->
-
-        <section class="cards contact" id="contact">
-
-            <div class="contact-title">
-
-                <h2 class="title">
-                    Get In Touch
-                </h2>
-
-            </div>
-
-            <div class="contact-info">
 
                 <p>
-                    This portfolio showcases the projects,
-                    technical experience and development work
-                    of Hamza Oumour.
+                    <a
+                        href="https://www.indiegogo.com/en/projects/hamzaoumour/m-duinocore-it-s-more-than-an-arduino-in-a-chip"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View M-DuinoCore project
+                    </a>
+                </p>
+            </article>
+
+            <article class="project">
+                <h3>Saudi Tremor Watch</h3>
+
+                <p>
+                    A student project involving ESP32 and Bluetooth Low
+                    Energy technologies, to which I contributed.
                 </p>
 
-            </div>
+                <p>
+                    <a
+                        href="https://www.pmu.edu.sa/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Prince Mohammad Bin Fahd University
+                    </a>
+                </p>
+            </article>
 
-            <div class="content">
+            <article class="project">
+                <h3>Arduino and Electronics Prototyping</h3>
 
-                <a href="mailto:hamza.oumour.ca@gmail.com"
-                   class="contact-btn">
+                <p>
+                    Development of electronic prototypes and Arduino-based
+                    solutions involving sensors, microcontrollers,
+                    Bluetooth communication, and IoT concepts.
+                </p>
 
-                    Contact Hamza Oumour
+                <p>
+                    <a
+                        href="https://www.fiverr.com/hamuzao/prototype-your-arduino-bluetooth-project"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Fiverr profile
+                    </a>
+                </p>
+            </article>
 
-                </a>
+        </section>
 
-            </div>
+        <section id="experience">
+            <h2>Professional Experience</h2>
 
+            <article>
+                <h3>Freelance Arduino and Electronics Developer</h3>
+
+                <p>
+                    Freelance work focused on Arduino, electronics,
+                    Bluetooth communication, and prototype development.
+                </p>
+
+                <p>
+                    Previously provided services through Fiverr,
+                    maintaining a 4.9/5 client rating.
+                </p>
+
+                <p>
+                    <a
+                        href="https://www.fiverr.com/hamuzao/prototype-your-arduino-bluetooth-project"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Fiverr Profile
+                    </a>
+                </p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact and Online Profiles</h2>
+
+            <ul>
+                <li>
+                    <a
+                        href="https://github.com/hamzaoumourca-source"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://www.linkedin.com/in/hamza-oumour-511b16173"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://www.fiverr.com/hamuzao/prototype-your-arduino-bluetooth-project"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Fiverr
+                    </a>
+                </li>
+            </ul>
         </section>
 
     </main>
 
-
-    <!-- Footer -->
-
-    <footer class="footer">
-
-        <p class="footer-title">
-            Copyrights &copy; Hamza Oumour
-        </p>
-
+    <footer>
         <p>
-            Embedded Systems |
-            IoT |
-            Software Development |
-            Morocco
+            © 2026 Hamza Oumour. All rights reserved.
         </p>
-
     </footer>
 
 </body>
-
 </html>
