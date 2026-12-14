@@ -1,4 +1,3 @@
-
 User-agent: *
 Allow: /
 
@@ -14,4 +13,4 @@ Allow: /
 User-agent: GPTBot
 Disallow: /
 
-Sitemap: https://hamzaoumourca-source.github.io/sitemap.xml
+Sitemap: https://hamzaoumourca-source.github.io/portfolio/sitemap.xml
